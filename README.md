@@ -295,6 +295,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4015-weighted-sum-of-a-tree](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4015-weighted-sum-of-a-tree/) | Medium |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 | [4020-elevator-requests-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4020-elevator-requests-i/) | Easy |
+| [4024-nearest-available-drone](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4024-nearest-available-drone/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1698,6 +1699,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3886-sum-of-sortable-integers](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
+| [4024-nearest-available-drone](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4024-nearest-available-drone/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
