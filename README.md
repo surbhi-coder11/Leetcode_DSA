@@ -294,6 +294,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 | [4015-weighted-sum-of-a-tree](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4015-weighted-sum-of-a-tree/) | Medium |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
+| [4020-elevator-requests-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4020-elevator-requests-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -812,6 +813,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [4020-elevator-requests-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4020-elevator-requests-i/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
