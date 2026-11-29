@@ -344,6 +344,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4008-minimum-initial-strength-to-defeat-all-monsters/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | Medium |
+| [4026-maximum-gap-between-stations](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4026-maximum-gap-between-stations/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -455,6 +456,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3983-subsequence-after-one-replacement](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 | [4001-aggregate-two-time-series](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4001-aggregate-two-time-series/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
+| [4026-maximum-gap-between-stations](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4026-maximum-gap-between-stations/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -573,6 +575,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3983-subsequence-after-one-replacement](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 | [4006-count-valid-prefixes](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4006-count-valid-prefixes/) | Easy |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
+| [4026-maximum-gap-between-stations](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4026-maximum-gap-between-stations/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
