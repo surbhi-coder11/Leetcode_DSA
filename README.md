@@ -296,6 +296,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 | [4020-elevator-requests-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4020-elevator-requests-i/) | Easy |
 | [4024-nearest-available-drone](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4024-nearest-available-drone/) | Easy |
+| [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -342,6 +343,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3767-maximize-points-after-choosing-k-tasks/) | Medium |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4008-minimum-initial-strength-to-defeat-all-monsters/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
+| [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
