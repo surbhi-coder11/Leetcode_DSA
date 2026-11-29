@@ -870,6 +870,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4008-minimum-initial-strength-to-defeat-all-monsters/) | Medium |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4012-count-of-unfinished-tasks-after-each-shift/) | Medium |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
+| [4022-k-th-digit-in-infinite-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4022-k-th-digit-in-infinite-string/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1443,6 +1444,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4002-count-valid-sequences](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4002-count-valid-sequences/) | Medium |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
+| [4022-k-th-digit-in-infinite-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4022-k-th-digit-in-infinite-string/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
