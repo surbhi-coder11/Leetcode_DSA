@@ -569,6 +569,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3863-minimum-operations-to-sort-a-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 | [4006-count-valid-prefixes](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4006-count-valid-prefixes/) | Easy |
+| [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1441,6 +1442,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3886-sum-of-sortable-integers](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [4002-count-valid-sequences](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4002-count-valid-sequences/) | Medium |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
+| [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1693,6 +1695,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
+| [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
