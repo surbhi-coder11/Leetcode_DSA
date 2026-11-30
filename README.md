@@ -300,6 +300,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | Medium |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4031-find-all-numbers-disappeared-in-an-array-ii/) | Medium |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4032-longest-subarray-with-at-most-k-distinct-prime-factors/) | Medium |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4034-minimum-bishop-moves-to-reach-target/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1464,6 +1465,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
 | [4022-k-th-digit-in-infinite-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4022-k-th-digit-in-infinite-string/) | Medium |
 | [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4032-longest-subarray-with-at-most-k-distinct-prime-factors/) | Medium |
+| [4034-minimum-bishop-moves-to-reach-target](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4034-minimum-bishop-moves-to-reach-target/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
