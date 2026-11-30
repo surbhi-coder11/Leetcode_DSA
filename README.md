@@ -299,6 +299,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4024-nearest-available-drone](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4024-nearest-available-drone/) | Easy |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | Medium |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4031-find-all-numbers-disappeared-in-an-array-ii/) | Medium |
+| [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4032-longest-subarray-with-at-most-k-distinct-prime-factors/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -680,6 +681,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [3805-count-caesar-cipher-pairs](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3805-count-caesar-cipher-pairs/) | Medium |
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3859-count-subarrays-with-k-distinct-integers/) | Hard |
+| [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4032-longest-subarray-with-at-most-k-distinct-prime-factors/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -778,6 +780,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3859-count-subarrays-with-k-distinct-integers](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3859-count-subarrays-with-k-distinct-integers/) | Hard |
+| [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4032-longest-subarray-with-at-most-k-distinct-prime-factors/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1460,6 +1463,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4010-maximize-pair-strength-using-gcd](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
 | [4022-k-th-digit-in-infinite-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4022-k-th-digit-in-infinite-string/) | Medium |
+| [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4032-longest-subarray-with-at-most-k-distinct-prime-factors/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1733,6 +1737,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3658-gcd-of-odd-and-even-sums](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
+| [4032-longest-subarray-with-at-most-k-distinct-prime-factors](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4032-longest-subarray-with-at-most-k-distinct-prime-factors/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
