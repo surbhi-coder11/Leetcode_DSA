@@ -298,6 +298,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4020-elevator-requests-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4020-elevator-requests-i/) | Easy |
 | [4024-nearest-available-drone](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4024-nearest-available-drone/) | Easy |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | Medium |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4031-find-all-numbers-disappeared-in-an-array-ii/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -748,6 +749,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4031-find-all-numbers-disappeared-in-an-array-ii/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -881,6 +883,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4012-count-of-unfinished-tasks-after-each-shift/) | Medium |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 | [4022-k-th-digit-in-infinite-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4022-k-th-digit-in-infinite-string/) | Medium |
+| [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4031-find-all-numbers-disappeared-in-an-array-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
