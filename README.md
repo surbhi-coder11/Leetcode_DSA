@@ -458,6 +458,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4001-aggregate-two-time-series](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4001-aggregate-two-time-series/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 | [4026-maximum-gap-between-stations](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4026-maximum-gap-between-stations/) | Medium |
+| [4030-check-ascii-palindromic](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -577,6 +578,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [4006-count-valid-prefixes](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4006-count-valid-prefixes/) | Easy |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
 | [4026-maximum-gap-between-stations](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4026-maximum-gap-between-stations/) | Medium |
+| [4030-check-ascii-palindromic](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1374,6 +1376,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [4030-check-ascii-palindromic](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
