@@ -457,6 +457,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3643-flip-square-submatrix-vertically](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 | [4001-aggregate-two-time-series](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4001-aggregate-two-time-series/) | Medium |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
@@ -577,6 +578,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [3838-weighted-word-mapping](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 | [4006-count-valid-prefixes](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4006-count-valid-prefixes/) | Easy |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
