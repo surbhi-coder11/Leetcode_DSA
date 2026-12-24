@@ -1440,6 +1440,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [0224-basic-calculator](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/0224-basic-calculator/) | Hard |
 | [0233-number-of-digit-one](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/0233-number-of-digit-one/) | Hard |
 | [0268-missing-number](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0396-rotate-function](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/0396-rotate-function/) | Medium |
 | [0400-nth-digit](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/0400-nth-digit/) | Medium |
@@ -1972,4 +1973,8 @@ To improve problem-solving skills and prepare for coding interviews.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
