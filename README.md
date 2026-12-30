@@ -171,6 +171,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [1980-find-unique-binary-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -558,6 +559,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2075-decode-the-slanted-ciphertext](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -662,6 +664,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [1679-max-number-of-k-sum-pairs](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -1179,6 +1182,7 @@ To improve problem-solving skills and prepare for coding interviews.
 | [1189-maximum-number-of-balloons](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3713-longest-balanced-substring-i](https://github.com/surbhi-coder11/Leetcode_DSA/tree/main/3713-longest-balanced-substring-i/) | Medium |
